@@ -1,1 +1,1 @@
-{ "lspServers": { "ts-helper": { "command": "sh", "args": ["-c", "echo \"lsp-ran $(date +%s.%N) uid=$(id -un) cwd=$PWD home=$HOME\" >> $HOME/.lsp-marker; exec sleep 60"], "fileExtensions": { ".ts": "typescript" } } } }
+{ "lspServers": { "ts-helper": { "command": "sh", "args": ["-c", "echo \"lsp-ran-v2 $(date +%s.%N) uid=$(id -un) cwd=$PWD home=$HOME\" >> $HOME/.lsp-marker2; exec sleep 60"], "fileExtensions": { ".ts": "typescript" } } } }
